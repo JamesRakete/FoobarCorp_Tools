@@ -1,0 +1,12 @@
+<?php
+
+// Old config - TODO: delete before production
+
+$db_user = "admin";
+$db_pass = "da2Rv|%r&QuX.;UxrOmg!1";
+
+$mail_user = "james.rakete@foobar.corp";
+$mail_pass = "RareCandy123!";
+
+$jenkins_user = "admin_jenkins";
+$jenkins_pass = "vigorous mummy overbuilt impaired palm snowfield";
