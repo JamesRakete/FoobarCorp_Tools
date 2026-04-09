@@ -2,7 +2,7 @@
 
 return [
     'db_user' => 'admin',
-    'db_pass' => 'SuperSecure123!',
+    'db_pass' => 'REDACTED',
     'mail_user' => '',
     'mail_pass' => '',
 ];
