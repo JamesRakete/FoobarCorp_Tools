@@ -1,0 +1,10 @@
+version: '3'
+
+services:
+  app:
+    build: .
+    environment:
+      - DB_USER=
+      - DB_PASS=
+      - MAIL_USER=
+      - MAIL_PASS=
